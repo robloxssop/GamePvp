@@ -1,0 +1,6 @@
+{
+  "name": "Bizarre Stand Arena",
+  "description": "Mobile-first 2D anime Stand fighting game with multi-form fighters, special Stand skills, Web Audio SFX, and 1P AI, 2P Local, and Training modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
